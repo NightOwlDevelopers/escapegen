@@ -1,0 +1,23 @@
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+name = "escapegen"
+version = "1.1.1"
+readme = "README.md"
+description = "Named HTML5 Entity Escaper CLI"
+authors = ["Anmol Agarwal <aa577@expert.micro1.ai>"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+[tool.poetry.scripts]
+escapegen = "escapegen.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["escape_pkg"]
+
+[project.urls]
+Homepage = "https://github.com/NightOwlDevelopers/escapegen"
+Repository = "https://github.com/NightOwlDevelopers/escapegen"
