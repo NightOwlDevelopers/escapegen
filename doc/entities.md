@@ -1,0 +1,3 @@
+# Entities
+
+HTML escape tables.
